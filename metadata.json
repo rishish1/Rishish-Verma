@@ -1,0 +1,8 @@
+{
+  "name": "SmartBill Pro",
+  "description": "A comprehensive billing and inventory management application with AI-powered smart billing, professional invoice generation, and real-time business insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
